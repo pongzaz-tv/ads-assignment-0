@@ -4,13 +4,13 @@ def sum_even(numbers: list) -> int:
     """
     i = 0
     sum = 0
-    if (numbers == []):
-        return 0
-    while (i>len(numbers)):
-        i+=1
-        if (numbers[i]/2 == True):
+
+    while (i<len(numbers)):
+        if (numbers[i]%2 == 0):
             sum += numbers[i]
+        i+=1
     return sum
+
     # TODO (Commit 2): Implement this function
     
 
